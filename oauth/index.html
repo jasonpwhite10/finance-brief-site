@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Returning to Personal Finance Brief…</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <h1>Returning to the app…</h1>
+    <p class="lead">Your bank connection is finishing. If nothing happens, return to the Personal Finance Brief window on your computer.</p>
+  </main>
+  <script>
+    // OAuth redirect URI for Plaid Link. Plaid adds ?oauth_state_id=... to this URL.
+    // Forward the browser, with that query string, back to the local app on this computer.
+    // Change LOCAL_APP if the local app runs on a different address.
+    var LOCAL_APP = "http://localhost:8000/oauth";
+    if (window.location.search) {
+      window.location.replace(LOCAL_APP + window.location.search);
+    }
+  </script>
+</body>
+</html>

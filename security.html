@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security · Personal Finance Brief</title>
+  <meta name="description" content="Security practices for Personal Finance Brief, a private single-user personal finance tool.">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="">
+    <a class="name" href="./">Personal Finance Brief</a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="security.html" aria-current="page">Security</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Security</h1>
+    <p class="meta">Last updated December 3, 2026</p>
+    <p>Personal Finance Brief is a single-user tool, so its security model is simple: keep the data on hardware the owner controls, keep it off the public internet, and only ever read.</p>
+
+    <table>
+      <tr><th>Area</th><th>Practice</th></tr>
+      <tr><td>Access scope</td><td>Read-only Plaid products only: Transactions, Balance, Investments, Liabilities. No Auth, Transfer or payment products.</td></tr>
+      <tr><td>Credentials</td><td>Bank logins are entered only in Plaid Link and are never seen or stored by the app.</td></tr>
+      <tr><td>Secrets</td><td>Plaid client ID, secret and access tokens, and API keys are kept in an environment file or container secrets outside the code repository. A pre-commit scan blocks secrets from being committed.</td></tr>
+      <tr><td>Network exposure</td><td>The app's web pages are served only on a private, encrypted network (Tailscale). No port forwarding, public tunnels or public hosting of financial pages.</td></tr>
+      <tr><td>Data at rest</td><td>The database is stored on an encrypted volume, with nightly backups to a second encrypted location.</td></tr>
+      <tr><td>Data in transit</td><td>All calls to Plaid and other APIs use TLS (HTTPS).</td></tr>
+      <tr><td>Data minimization</td><td>Only the last four digits of account numbers are displayed. AI services receive public headlines and aggregated totals only, never account-level data.</td></tr>
+      <tr><td>Users</td><td>One user, the owner. There are no other accounts, logins or user data.</td></tr>
+      <tr><td>Monitoring</td><td>Every sync job is logged, and a failed job is flagged on the next summary page.</td></tr>
+      <tr><td>Revocation</td><td>Access to any connected institution can be revoked at <a href="https://my.plaid.com">my.plaid.com</a> or by removing the connection.</td></tr>
+    </table>
+  </main>
+
+  <footer>
+    <p>Personal Finance Brief · Operated by Jason White, Texas, USA · <a href="./">Home</a> · <a href="privacy.html">Privacy policy</a></p>
+  </footer>
+</body>
+</html>

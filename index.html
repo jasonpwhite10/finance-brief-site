@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Finance Brief</title>
+  <meta name="description" content="A private, single-user, read-only personal finance tool. Not a commercial product.">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="">
+    <a class="name" href="./">Personal Finance Brief</a>
+    <nav>
+      <a href="./" aria-current="page">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="security.html">Security</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>A private, read-only personal finance tool</h1>
+    <p class="lead">Personal Finance Brief is a personal project built and used by one person, Jason White, to keep track of his own household finances. It is not a commercial product or service, and it has no other users.</p>
+
+    <div class="card">
+      <strong>What it does</strong>
+      <ul>
+        <li>Reads balances and transactions from the owner's own bank, mortgage and retirement accounts through <a href="https://plaid.com">Plaid</a>.</li>
+        <li>Stores that data in a private database on hardware the owner controls.</li>
+        <li>Builds two private web pages for the owner: a daily summary of the week's budget and a weekly planning summary.</li>
+      </ul>
+    </div>
+
+    <h2>What it does not do</h2>
+    <ul>
+      <li><strong>No public accounts or sign-ups.</strong> Only the owner's own accounts are ever connected.</li>
+      <li><strong>No money movement.</strong> It reads data only and cannot transfer, pay or move funds.</li>
+      <li><strong>No public financial data.</strong> The summary pages are reachable only on the owner's private network. This public site contains no financial information.</li>
+      <li><strong>No selling or sharing of data.</strong> Data is never sold, rented, or shared for advertising.</li>
+    </ul>
+
+    <h2>Plaid products used</h2>
+    <p>Transactions, Balance, Investments and Liabilities. All are read-only. Auth, Transfer and other payment products are not used.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this project can be sent by opening an issue on its <a href="https://github.com/jasonpwhite10/finance-brief-site/issues">GitHub repository</a>.</p>
+  </main>
+
+  <footer>
+    <p>Personal Finance Brief · Operated by Jason White, Texas, USA · <a href="privacy.html">Privacy policy</a> · <a href="security.html">Security</a></p>
+  </footer>
+</body>
+</html>

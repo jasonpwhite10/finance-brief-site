@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Personal Finance Brief</title>
+  <meta name="description" content="Privacy policy for Personal Finance Brief, a private single-user personal finance tool.">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="">
+    <a class="name" href="./">Personal Finance Brief</a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="security.html">Security</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective December 3, 2026</p>
+
+    <p>Personal Finance Brief ("the app") is a personal, non-commercial tool operated by Jason White ("the owner") for his own use. The only person whose financial data the app handles is the owner. This policy explains what the app collects, how it is used, and how it is protected.</p>
+
+    <h2>1. Information collected</h2>
+    <p>With the owner's authorization, the app uses <a href="https://plaid.com">Plaid Inc.</a> to read the following from the owner's own financial accounts:</p>
+    <ul>
+      <li>Account names, types and the last four digits of account numbers</li>
+      <li>Account balances</li>
+      <li>Transactions: date, amount, merchant name and category</li>
+      <li>Investment holdings and balances for retirement accounts</li>
+      <li>Loan details for the owner's mortgage, such as principal, interest rate and escrow</li>
+    </ul>
+    <p>The app does not collect full account numbers, login credentials, or data about anyone other than the owner. Bank credentials are entered directly into Plaid and are never seen or stored by the app.</p>
+
+    <h2>2. How information is used</h2>
+    <p>The data is used only to produce private budget and planning summaries for the owner, such as weekly spending, upcoming bills, and net worth trends. It is not used for advertising, profiling, credit decisions, or any purpose other than the owner's personal financial management.</p>
+
+    <h2>3. How information is stored</h2>
+    <ul>
+      <li>Data is stored in a private database on an encrypted storage volume on hardware owned by the owner.</li>
+      <li>The summary pages are served only on the owner's private network and are not reachable from the public internet.</li>
+      <li>Plaid access tokens and API keys are kept in a secret store outside the source code and are never published.</li>
+    </ul>
+
+    <h2>4. Sharing</h2>
+    <p>Financial data is never sold, rented or shared with third parties for marketing. The only services involved are:</p>
+    <ul>
+      <li><strong>Plaid</strong>, to retrieve account data. Plaid's handling of data is described in the <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid End User Privacy Policy</a>.</li>
+      <li><strong>Anthropic (Claude API)</strong>, used only to summarize public news headlines and to write short commentary from aggregated totals, such as a category's weekly spending. Account numbers, balances by account, and individual transactions are not sent.</li>
+    </ul>
+
+    <h2>5. Retention and deletion</h2>
+    <p>Data is kept for as long as the owner uses the app, to show long-term trends. The owner can delete the database at any time. Access to any connected account can be revoked through <a href="https://my.plaid.com">my.plaid.com</a> or by removing the connection in the app, after which no further data is retrieved.</p>
+
+    <h2>6. Security</h2>
+    <p>See the <a href="security.html">Security page</a> for the controls in place.</p>
+
+    <h2>7. Children</h2>
+    <p>The app is not directed to children and does not collect information from children.</p>
+
+    <h2>8. Changes</h2>
+    <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+    <h2>9. Contact</h2>
+    <p>Questions about this policy can be sent by opening an issue on the project's <a href="https://github.com/jasonpwhite10/finance-brief-site/issues">GitHub repository</a>.</p>
+  </main>
+
+  <footer>
+    <p>Personal Finance Brief · Operated by Jason White, Texas, USA · <a href="./">Home</a> · <a href="security.html">Security</a></p>
+  </footer>
+</body>
+</html>
